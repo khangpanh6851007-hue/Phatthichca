@@ -1,29 +1,31 @@
 # TÍCH PHƯỚC CỰC LẠC
 
-Website tĩnh tiếng Việt **Tích Phước Cực Lạc · Ultimate Edition** dùng để tự ghi nhật ký việc thiện, việc cần tránh, theo dõi điểm mô phỏng, hồ sơ cá nhân, nhật ký và các tính năng khác được triển khai trong `index.html`.
+Website ghi nhật ký việc thiện, việc cần tránh và theo dõi điểm Phước/Công đức theo cơ chế mô phỏng nội bộ.
+
+## Website
+
+- **Tên:** TÍCH PHƯỚC CỰC LẠC
+- **Phiên bản:** 2026
+- **Website liên kết đã phê duyệt:** Sổ Công Đức Và Phước Đức
+- **Trạng thái liên kết:** Đã phê duyệt
+- **Địa chỉ truy cập:** [Mở Sổ Công Đức Và Phước Đức](https://khangpanh6851007-hue.github.io/SoGhiChepCongDucPhuocDuc/)
+
+Đường dẫn URL của website liên kết được ẩn khỏi phần hiển thị; người dùng vẫn có thể bấm vào thẻ tên website để mở liên kết.
 
 ## Triển khai lên GitHub Pages
 
-1. Tạo một repository trên GitHub.
-2. Đưa `index.html` vào thư mục gốc của repository.
-3. Đưa thư mục `.github/workflows/` (chứa `deploy.yml`) và file `README.md` vào repository.
-4. Mở **Settings → Pages** và chọn **GitHub Actions** làm nguồn triển khai nếu GitHub yêu cầu.
-5. Push lên nhánh `main`. Workflow sẽ tự động build và deploy website lên GitHub Pages mỗi khi có thay đổi.
-
-## Cấu trúc repository
-
-```text
-.
-├── index.html
-├── README.md
-└── .github/
-    └── workflows/
-        └── deploy.yml
-```
+1. Đặt trang chính của website tại `index.html` ở thư mục gốc repository.
+2. Đặt workflow triển khai tại `.github/workflows/deploy.yml`.
+3. Commit và push các thay đổi lên nhánh `main`.
+4. GitHub Actions sẽ tự động build và triển khai website lên GitHub Pages.
 
 ## Lưu ý
 
-- `index.html` phải nằm ở thư mục gốc để workflow triển khai đúng nội dung website.
-- Dữ liệu được lưu trong trình duyệt của thiết bị. Hãy sử dụng chức năng sao lưu của website định kỳ; dữ liệu trình duyệt không tự đồng bộ giữa các thiết bị.
-- Website là công cụ tự ghi nhật ký và mô phỏng điểm số, không xác minh hành động ngoài đời thực hoặc xác nhận kết quả tâm linh.
-- Không đưa mật khẩu, khóa bí mật hoặc thông tin cá nhân nhạy cảm vào repository công khai.
+Website là công cụ tự ghi nhật ký và nhắc nhở sống tích cực. Điểm số, vật phẩm và phép quy đổi là dữ liệu mô phỏng trong ứng dụng, không xác nhận hay đo lường công đức, phước đức hoặc kết quả tâm linh ngoài đời thực. Dữ liệu được lưu trên trình duyệt của thiết bị; hãy sao lưu định kỳ.
+
+## Công nghệ
+
+- HTML
+- CSS
+- JavaScript
+- GitHub Pages
