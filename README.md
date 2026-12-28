@@ -5,11 +5,15 @@ Website tĩnh ghi nhật ký việc thiện, việc cần tránh, tiến trình 
 ## Tính năng chính
 
 - Danh sách việc thiện và việc cần tránh.
+- Có 13 việc thiện đặc biệt thuộc nhóm “Chơi Hết Lớn”.
 - Hồ sơ cá nhân, tiến độ, nhật ký hoạt động và sao lưu dữ liệu.
 - Shop vật phẩm sử dụng Phép quy đổi từ điểm Phước.
 - Số dư Phước có thể chuyển sang số âm khi mức phạt vượt quá số dư hiện tại.
 - Công Đức/Phép quy đổi hiển thị âm tương ứng; điểm cộng sau đó bù vào số dư âm.
-- Danh mục **“Chơi Có Tiếng, Chơi Lấy Tiếng”**: quy tắc nhắc nhở về lời nói xúc phạm hoặc bịa đặt đối với những người được nêu tên, hoặc lời nói bậy về tâm linh; mức phạt cấu hình là **−9.000.000.000.000 Phước** (phạt gấp đôi).
+- Quy tắc nhắc nhở “Chơi Có Tiếng, Chơi Lấy Tiếng” và “Chơi Mang Tiếng” trong danh sách việc cần tránh.
+- Điều kiện xét theo điểm Phước và tiến độ việc thiện:
+  - Dưới 10 tỷ Phước: hoàn thành ít nhất 62/124 việc thiện (50%).
+  - Từ 10 tỷ Phước trở lên: hoàn thành đủ 124/124 việc thiện (100%).
 - Dữ liệu được lưu cục bộ trên trình duyệt bằng `localStorage`.
 
 ## Lưu ý
