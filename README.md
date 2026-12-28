@@ -1,31 +1,38 @@
-# TÍCH PHƯỚC CỰC LẠC
+# Tích Phước Cực Lạc
 
-Website ghi nhật ký việc thiện, việc cần tránh và theo dõi điểm Phước/Công đức theo cơ chế mô phỏng nội bộ.
+Website tĩnh ghi nhật ký việc thiện, việc cần tránh, tiến trình cá nhân và điểm mô phỏng.
 
-## Website
+## Tính năng chính
 
-- **Tên:** TÍCH PHƯỚC CỰC LẠC
-- **Phiên bản:** 2026
-- **Website liên kết đã phê duyệt:** Sổ Công Đức Và Phước Đức
-- **Trạng thái liên kết:** Đã phê duyệt
-- **Địa chỉ truy cập:** [Mở Sổ Công Đức Và Phước Đức](https://khangpanh6851007-hue.github.io/SoGhiChepCongDucPhuocDuc/)
-
-Đường dẫn URL của website liên kết được ẩn khỏi phần hiển thị; người dùng vẫn có thể bấm vào thẻ tên website để mở liên kết.
-
-## Triển khai lên GitHub Pages
-
-1. Đặt trang chính của website tại `index.html` ở thư mục gốc repository.
-2. Đặt workflow triển khai tại `.github/workflows/deploy.yml`.
-3. Commit và push các thay đổi lên nhánh `main`.
-4. GitHub Actions sẽ tự động build và triển khai website lên GitHub Pages.
+- Danh sách việc thiện và việc cần tránh.
+- Hồ sơ cá nhân, tiến độ, nhật ký hoạt động và sao lưu dữ liệu.
+- Shop vật phẩm sử dụng Phép quy đổi từ điểm Phước.
+- Số dư Phước có thể chuyển sang số âm khi mức phạt vượt quá số dư hiện tại.
+- Công Đức/Phép quy đổi hiển thị âm tương ứng; điểm cộng sau đó bù vào số dư âm.
+- Danh mục **“Chơi Có Tiếng, Chơi Lấy Tiếng”**: quy tắc nhắc nhở về lời nói xúc phạm hoặc bịa đặt đối với những người được nêu tên, hoặc lời nói bậy về tâm linh; mức phạt cấu hình là **−9.000.000.000.000 Phước** (phạt gấp đôi).
+- Dữ liệu được lưu cục bộ trên trình duyệt bằng `localStorage`.
 
 ## Lưu ý
 
-Website là công cụ tự ghi nhật ký và nhắc nhở sống tích cực. Điểm số, vật phẩm và phép quy đổi là dữ liệu mô phỏng trong ứng dụng, không xác nhận hay đo lường công đức, phước đức hoặc kết quả tâm linh ngoài đời thực. Dữ liệu được lưu trên trình duyệt của thiết bị; hãy sao lưu định kỳ.
+Website là công cụ tự ghi nhật ký và nhắc nhở. Website không thể xác minh hành vi ngoài đời thực, không xác nhận việc ghi nhận trong sổ tâm linh và không đo lường công đức/tội nghiệp. Điểm số, vật phẩm và Phép chỉ là dữ liệu mô phỏng nội bộ, không đại diện hoặc bảo đảm kết quả tôn giáo ngoài đời thực.
 
-## Công nghệ
+## Triển khai GitHub Pages
 
-- HTML
-- CSS
-- JavaScript
-- GitHub Pages
+1. Đưa `index.html` vào thư mục gốc repository.
+2. Đặt workflow tại `.github/workflows/deploy.yml`.
+3. Push lên nhánh `main`.
+4. Trong **Settings → Pages**, chọn **GitHub Actions** làm nguồn triển khai nếu cần.
+5. Theo dõi tiến trình tại tab **Actions**.
+
+Workflow tự chạy khi có push lên `main` và hỗ trợ chạy thủ công bằng `workflow_dispatch`.
+
+## Cấu trúc repository
+
+```text
+.
+├── index.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
+```
