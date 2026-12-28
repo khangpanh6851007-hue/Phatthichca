@@ -1,29 +1,34 @@
 # 🪷 Tích Phước Cực Lạc
 
-Website ghi nhận việc thiện, việc cần tránh, theo dõi điểm Phước Đức và Công Đức/Phép. Giao diện được tối ưu cho điện thoại Android và iPhone/iPad.
+Website tự ghi nhận việc thiện, việc cần tránh, theo dõi điểm Phước Đức và Công Đức/Phép. Giao diện được tối ưu cho điện thoại Android và iOS.
 
-## Tính năng chính
+## Tính năng
 
-- **Việc thiện:** ghi nhận các việc thiện và theo dõi tiến độ.
-- **Việc cần tránh:** ghi nhận những hành vi cần tránh và theo dõi số lần.
-- **Giới hạn ghi nhận:** mỗi mục có thể được ghi nhận tối đa 100 lần trên từng hồ sơ.
-- **Hồ sơ cá nhân:** dữ liệu và điểm số được lưu riêng theo từng hồ sơ trên trình duyệt.
-- **Bảng điểm cao nhất:** xem thứ hạng hồ sơ; khu vực bảng điểm có khóa truy cập.
-- **Chỉnh sửa hồ sơ:** sửa tên, sửa Công Phước và sửa Phước Đức.
-- **Cộng/trừ điểm:** cộng hoặc trừ Phước Đức cho từng hồ sơ; số dư có thể âm và không đặt trần 100 tỷ.
-- **Quy đổi điểm:** Công Đức/Phép được hiển thị theo tỷ lệ 1.000 Phước Đức = 1 đơn vị.
-- **Shop và nhật ký:** theo dõi giao dịch, điểm đã sử dụng và lịch sử thay đổi.
-- **Sao lưu:** hỗ trợ xuất dữ liệu JSON để người dùng tự lưu trữ.
-- **Tương thích di động:** bố cục responsive cho Android Chrome và iOS Safari; nút bấm thân thiện cảm ứng, menu có thể vuốt ngang, hỗ trợ vùng an toàn màn hình.
+- Danh sách việc thiện và việc cần tránh, có tìm kiếm và ghi nhận theo từng mục.
+- Mỗi mục có thể được ghi nhận tối đa 100 lần trên từng hồ sơ.
+- Hồ sơ cá nhân riêng, lưu tiến độ và số dư trên trình duyệt.
+- Bảng điểm cao nhất có khóa truy cập ở phía trình duyệt.
+- Chỉnh sửa tên hồ sơ, Công Phước và Phước Đức.
+- Cộng/trừ Phước Đức cho hồ sơ; số dư có thể âm.
+- Quy đổi hiển thị: 1.000 Phước Đức = 1 Công Đức/Phép.
+- Shop vật phẩm, nhật ký giao dịch, quà tặng và vòng quay mỗi ngày.
+- Sao lưu và khôi phục dữ liệu JSON.
+- Giao diện responsive cho Android Chrome và iOS Safari.
+
+### Mục việc cần tránh mới
+
+Đã thêm mục **“Chơi Mang Tiếng - Cả Trái Đất Điều Nghe Thấy”** với mô tả về việc nhái hoặc lặp lại lời nói, câu chuyện của người khác, hoặc tự nói theo ý mình khiến câu chuyện bị lan truyền hay gây mang tiếng.
+
+Mức trừ được khai báo trong mã nguồn là `-9999999999999999999999`. JavaScript `Number` không thể biểu diễn chính xác mọi số nguyên lớn như vậy; giá trị khi tính toán có thể được làm tròn. Không dùng điểm mô phỏng này như một khoản tiền hay nghĩa vụ thực tế.
 
 ## Triển khai GitHub Pages
 
-1. Tạo repository GitHub.
-2. Đặt file website chính tại thư mục gốc repository với tên `index.html`.
-3. Thêm file workflow tại `.github/workflows/deploy.yml`.
+1. Đặt file website chính `index.html` tại thư mục gốc repository.
+2. Đặt `README.md` tại thư mục gốc.
+3. Đặt workflow tại `.github/workflows/deploy.yml`.
 4. Đẩy các thay đổi lên nhánh `main`.
-5. Mở **Settings → Pages** và chọn **GitHub Actions** nếu GitHub yêu cầu cấu hình nguồn triển khai.
-6. Theo dõi trạng thái tại tab **Actions**. Khi workflow hoàn tất, website sẽ được xuất bản bằng GitHub Pages.
+5. Trong GitHub, mở **Settings → Pages** và chọn **GitHub Actions** nếu cần.
+6. Theo dõi quá trình xuất bản tại tab **Actions**.
 
 ## Cấu trúc repository
 
@@ -36,19 +41,17 @@ Website ghi nhận việc thiện, việc cần tránh, theo dõi điểm Phư�
         └── deploy.yml
 ```
 
-## Lưu ý về dữ liệu và bảo mật
+## Dữ liệu và bảo mật
 
-- Dữ liệu hồ sơ được lưu trong `localStorage` của trình duyệt trên thiết bị hiện tại; dữ liệu không tự đồng bộ giữa các thiết bị hoặc trình duyệt.
-- Hãy xuất bản sao lưu JSON trước khi xóa dữ liệu trình duyệt hoặc đổi thiết bị.
-- Khóa mở bảng điểm được kiểm tra ở phía trình duyệt. Đây chỉ là khóa giao diện, không phải cơ chế bảo mật máy chủ; người có quyền truy cập mã nguồn có thể kiểm tra được.
-- Các điểm số, vật phẩm và Công Đức/Phép là giá trị mô phỏng nội bộ của website. Website không xác minh việc thiện ngoài đời thực và không thể xác nhận công đức hay kết quả tâm linh thực tế.
+- Dữ liệu được lưu trong `localStorage` của trình duyệt trên thiết bị hiện tại; không tự đồng bộ giữa các thiết bị.
+- Hãy xuất JSON dự phòng trước khi xóa dữ liệu trình duyệt hoặc đổi thiết bị.
+- Khóa bảng điểm được kiểm tra ở phía trình duyệt, không phải bảo mật máy chủ.
+- Website là công cụ tự ghi nhật ký và nhắc nhở. Website không thể xác minh hành động ngoài đời hoặc xác nhận công đức, phước đức hay kết quả tâm linh.
+- Điểm số, vật phẩm và Phép là giá trị mô phỏng nội bộ, không đại diện cho tiền thật hoặc giá trị tâm linh được xác nhận.
 
 ## Công nghệ
 
-- HTML
-- CSS responsive
-- JavaScript
-- GitHub Pages và GitHub Actions
+HTML, CSS responsive, JavaScript và GitHub Pages Actions.
 
 ---
 
